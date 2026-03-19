@@ -1,0 +1,149 @@
+body{
+font-family: Arial;
+margin:0;
+background:#f4f8f4;
+}
+
+/* HEADER */
+/* HEADER MODERNE */
+
+.main-header{
+background-image: url("ori_parc-de-la-feyssine-plan-de-masse-des-amenagements-paysagers-1-1000e-avril-2000.-cote-amv-6fi39-.-converti-depuis-jpg.png");
+background-size: cover;
+background-position: center;
+position: relative;
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 60px 40px;
+color: white;
+}
+
+/* Overlay sombre pour lisibilité */
+.main-header::before{
+content: "";
+position: absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background: rgba(0,0,0,0.4);
+}
+
+/* Contenu au-dessus de l'overlay */
+.main-header *{
+position: relative;
+z-index: 1;
+}
+
+/* Logos */
+.logo{
+height:70px;
+background: rgba(255,255,255,0.2);
+padding:10px;
+border-radius:10px;
+backdrop-filter: blur(5px);
+}
+
+.logo-right{
+height:80px;
+}
+
+/* Texte */
+.header-content{
+text-align:center;
+flex:1;
+}
+
+.header-content h1{
+margin:0;
+font-size:36px;
+}
+
+.header-content p{
+margin-top:10px;
+font-size:18px;
+}
+
+/* MENU */
+nav{
+background:#1b5e20;
+display:flex;
+justify-content:center;
+}
+
+nav a{
+color:white;
+padding:15px;
+text-decoration:none;
+}
+
+nav a:hover{
+background:#388e3c;
+}
+
+/* ARTICLES */
+.articles{
+display:grid;
+grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+gap:20px;
+padding:40px;
+}
+
+.article{
+background:white;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+overflow:hidden;
+}
+
+.article img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.article h2{
+padding:10px;
+}
+
+.article p{
+padding:0 10px 10px;
+}
+
+.article a{
+display:block;
+padding:10px;
+background:#2e7d32;
+color:white;
+text-align:center;
+text-decoration:none;
+}
+
+/*footer
+/* FOOTER MODERNE */
+
+.main-footer{
+background: linear-gradient(135deg, #1b5e20, #2e7d32);
+color: white;
+text-align: center;
+padding: 30px 20px;
+margin-top: 50px;
+}
+
+.footer-content{
+max-width: 800px;
+margin: auto;
+}
+
+.footer-title{
+font-size: 20px;
+font-weight: bold;
+margin-bottom: 10px;
+}
+
+.footer-authors{
+margin-top: 10px;
+font-size: 14px;
+opacity: 0.8;
+}
